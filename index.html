@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HW9 Test</title>
+    <link rel="stylesheet" href="css/styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Oswald:wght@200..700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- // Intro -->
+    <div class="main-box">
+        <header>
+            <!-- the webpages for this project specifically -->
+
+            <div class="profile-header">
+                <img class="profile-img" src="images/me.webp" alt="Profile Picture">
+                <h1>Victor Perez</h1>
+            </div>
+            <nav class="UnderlineNav" aria-label="Primary">
+                <ul class="UnderlineItemList" role="list">
+
+                    <li class="UnderlineNavItem">
+                        <a href="https://iisaltyf.github.io/COMP484_Project1/" class="UnderlineItem">
+                            My Webpage
+                        </a>
+                    </li>
+                    <!-- Todo thingy -->
+                    <!-- <li class="UnderlineNavItem">
+                        <a href="https://iisaltyf.github.io/COMP484_Project1/" target="_blank" class="UnderlineItem">
+                            Projects
+                        </a> -->
+                    </li>
+                    <li class="UnderlineNavItem">
+                        <a href="https://github.com/iiSaltyF" target="_blank" class="UnderlineItem">
+                            My GitHub
+                        </a>
+                    </li>
+                    <li class="UnderlineNavItem">
+                        <a href="MyResume.pdf" class="UnderlineItem" download>
+                            Resume <small>&lpar;Printer Friendly&rpar;</small>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+
+            <!-- Part 1: Date Display -->
+            <section class="content-wrap">
+                <h1 id="current-date"></h1>
+            </section>
+
+            <!-- Part 2: Number Conversions-->
+            <section class="content-wrap">
+                <h3>Number Conversion Tests</h3>
+                <ul id="results" class=""></ul>
+            </section>
+
+            <!-- Part 3: Number Formatting -->
+            <section class="content-wrap">
+                <!-- Price calc using AV tax rate -->
+                <h3>Math and Number Formatting</h3> 
+                <label for="item-price">Item Price:</label>
+                <input type="number" id="item-price">
+                <br>
+                <label for="tax-rate">Tax Rate:</label>
+                <input type="number" id="tax-rate">
+                <br>
+                <label for="shipping-cost">Shipping Cost:</label>
+                <input type="number" id="shipping-cost">
+
+                <button id="calculate-btn">Calculate</button>
+                <hr>
+                <div id="math-results"></div>
+                <br>
+            </section>
+            <hr>
+        </main>
+
+        <!-- // Footer & contact info -->
+        <footer class="content-wrap">
+            <div class="contact-info">
+                <h2>Let's Keep in Touch!</h2>
+
+                <!-- Social media and contact links. Add or remove any networks. -->
+                <div>
+                    <a href="mailto:victor.perez.521@my.csun.edu">victor.perez.521@my.csun.edu</a>
+                    <h4>
+                        Phone: &lpar;&ast;&ast;&ast;&rpar;
+                        &ast;&ast;&ast;&minus;
+                        &ast;&ast;&ast;&ast;
+                    </h4>
+                    <!-- <a href="https://iisaltyf.github.io/COMP484_Project1/index.html" target="_blank">My Website</a> -->
+                    <!-- <a href="#" target="_blank">Twitter</a>
+                <a href="#" target="_blank">LinkedIn</a>
+                <a href="#" target="_blank">Facebook</a> -->
+                </div>
+
+                <!-- do I touch this? -->
+                <!-- <p>Copyright 2017 by Victor Perez</p> -->
+            </div>
+        </footer>
+    </div>
+
+    <script src="js/script.js" defer></script>
+</body>
+
+</html>
